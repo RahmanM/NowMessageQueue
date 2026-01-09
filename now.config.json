@@ -1,0 +1,6 @@
+{
+    "scope": "x_293046_message_q",
+    "scopeId": "badf2ef8835632106061e470ceaad305",
+    "name": "Message Queue",
+    "tsconfigPath": "./src/server/tsconfig.json"
+}
